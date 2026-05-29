@@ -276,15 +276,18 @@
       display: inline-flex;
       align-items: center;
       flex: none;
+      position: relative;
+      margin-right: 10px;
     }
 
     .seg-chevron {
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
       color: var(--text-3);
-      margin-left: 2px;
-      margin-right: 10px;
       pointer-events: none;
       user-select: none;
-      vertical-align: middle;
       display: inline-flex;
       align-items: center;
     }
@@ -298,7 +301,7 @@
       font-weight: 500;
       cursor: pointer;
       outline: none;
-      padding: 0;
+      padding: 0 14px 0 0;
       appearance: none;
       -webkit-appearance: none;
     }

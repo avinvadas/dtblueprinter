@@ -634,7 +634,7 @@ function fitSelect(sel) {
   const ctx = _fitCanvas.getContext('2d');
   const cs = getComputedStyle(sel);
   ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
-  sel.style.width = Math.ceil(ctx.measureText(sel.value).width) + 4 + 'px';
+  sel.style.width = Math.ceil(ctx.measureText(sel.value).width) + 18 + 'px';
 }
 // Re-fit all selects once webfonts are fully loaded (Inter arrives async)
 document.fonts.ready.then(() => {
